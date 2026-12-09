@@ -39,3 +39,5 @@ decisions and what is left to check on a real charger: [TODO.md](TODO.md).
 ## License
 
 Apache-2.0 (see [LICENSE](LICENSE)).
+
+SMA, the SMA logo and SMA EV Charger are trademarks of SMA Solar Technology AG. This integration is unofficial and is not affiliated with, endorsed or sponsored by SMA Solar Technology AG.

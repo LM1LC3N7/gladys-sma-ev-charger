@@ -225,3 +225,5 @@ toute la maison, l'index de la borne en est une part, pas un ajout.
 - Jamais testé avec une vraie borne : les réponses d'une vraie (les modes
   proposés, les droits de chaque utilisateur, la durée du jeton) peuvent
   différer.
+
+SMA, le logo SMA et SMA EV Charger sont des marques de SMA Solar Technology AG. Cette intégration est non officielle, sans lien avec SMA Solar Technology AG ni approuvée par SMA Solar Technology AG.

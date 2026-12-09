@@ -207,3 +207,5 @@ whole home, the index of the charger is a part of it, not an addition.
 - Never tested with a real charger: the answers of a real one (the
   operating modes offered, the rights of each user, the lifetime of the
   token) may differ.
+
+SMA, the SMA logo and SMA EV Charger are trademarks of SMA Solar Technology AG. This integration is unofficial and is not affiliated with, endorsed or sponsored by SMA Solar Technology AG.

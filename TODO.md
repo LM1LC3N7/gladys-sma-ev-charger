@@ -268,6 +268,7 @@ up to date at the end of every milestone.
   the watch going on, the warning kept, the rhythm kept.
 - **Demo files of the template** (`src/devices/*`, `scenes.js`, `widgets.js`,
   `weather.js` and their tests) deleted with `git rm`.
+- Logo (2026-12-09): forbidden. https://policy.sma.energy/en/logo-usage: the SMA logo may only be used after actively accepting a licence (non-exclusive, advertising and press purposes, no use giving an impression of a business relationship). Owner SMA Solar Technology AG read there and in https://www.sma.de footer.
 
 ## Next patch
 

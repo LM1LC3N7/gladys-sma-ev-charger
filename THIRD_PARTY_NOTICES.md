@@ -65,3 +65,5 @@ gladys-alfen, limits as parameters); `src/sma/http.js` (the answer parser,
 the TLS connection checked before any byte), `src/publisher.js` and the
 command rules of `src/app.js` follow gladys-alfen; all are Apache License
 2.0 integrations of the same author.
+
+SMA, the SMA logo and SMA EV Charger are trademarks of SMA Solar Technology AG. This integration is unofficial and is not affiliated with, endorsed or sponsored by SMA Solar Technology AG.
